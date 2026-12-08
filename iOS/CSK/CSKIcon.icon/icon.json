@@ -132,6 +132,9 @@
           ],
           "glass-specializations" : [
             {
+              "value" : true
+            },
+            {
               "appearance" : "tinted",
               "value" : true
             }
